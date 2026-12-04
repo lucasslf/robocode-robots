@@ -11,6 +11,7 @@ to a ladder.
 | Wiggins | 0.6 | Wave-surfing movement, basic radar |
 | HariSeldon | 0.2.1 | Dynamic-clustering gun experiment (KdTree) |
 | Bud | 1.0 | AI-built (2026): guess-factor gun + wave-surfing movement, for the AI ladder |
+| Hippo | 1.0 | AI-built experiment: chaotic logistic-map movement, UCB bandit gun, phase-locked firing |
 
 Sources recovered from the original 2012 jars, which shipped with
 `robot.include.source=true`. Dodger 1.0 is not here: its jar has no
