@@ -16,8 +16,7 @@ subprojects {
     }
 
     tasks.named('jar') {
-        archiveBaseName = "lucasslf.${project.ext.robotName}"
-        archiveVersion = project.version
+        archiveFileName = "lucasslf.${project.ext.robotName}_${project.version}.jar"
         // robot.include.source=true, as in the original jars
         from(sourceSets.main.allJava)
     }
