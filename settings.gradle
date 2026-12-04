@@ -1,2 +1,2 @@
 rootProject.name = 'robocode-robots'
-include 'wiggins', 'hariseldon', 'bud'
+include 'wiggins', 'hariseldon', 'bud', 'hippo'
